@@ -30,6 +30,8 @@ hiding it.
       Document intake service with SHA-256 checksums, a status workflow and a full audit trail.
       Plain Node.js, zero dependencies, 12 API tests.
       <br><br>
+      <a href="https://docvault-zqxo.onrender.com"><b>▶ Live demo</b></a> <sub>(can take a minute to wake up)</sub>
+      <br><br>
       <img src="https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white" alt="Node.js">
       <img src="https://img.shields.io/badge/REST_API-0b1020" alt="REST API">
       <img src="https://img.shields.io/badge/tests-passing-brightgreen" alt="Tests passing">
