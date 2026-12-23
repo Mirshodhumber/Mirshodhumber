@@ -14,11 +14,23 @@ I'm a full-stack developer moving into **AI engineering**. I like building thing
 APIs, tested backends, accessible frontends — and now AI products that show their work instead of
 hiding it.
 
-- 🔭 **Building now:** **Glassbox** — an interactive 3D walk-through of machine learning, with an AI assistant whose every step you can watch live
+- 🔭 **Building now:** [**Glassbox**](https://glassbox-ml.vercel.app) — an interactive walk-through of machine learning: train real models live, and follow each word through a tiny language model ([code](https://github.com/Mirshodhumber/glassbox))
 - 🌱 **Learning:** TypeScript, React/Next.js, Python, FastAPI, PyTorch, the Claude API
 - 💼 **Looking for:** Full-Stack AI Engineer roles
 
 ## 🚀 Featured projects
+
+<a href="https://glassbox-ml.vercel.app">
+  <img src="https://raw.githubusercontent.com/Mirshodhumber/glassbox/main/docs/assets/token-engine.png" alt="Glassbox: one token travelling through every part of a small language model" width="100%">
+</a>
+<h3>🔍 <a href="https://github.com/Mirshodhumber/glassbox">Glassbox</a></h3>
+
+Watch machine learning happen, step by step: real models trained live, a digit reader in 3D, and a language
+model opened up so every calculation behind each word is on screen.
+
+<a href="https://glassbox-ml.vercel.app"><b>▶ Live demo</b></a>
+
+<img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white" alt="NumPy">
 
 <table>
   <tr>
