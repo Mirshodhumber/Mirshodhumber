@@ -75,7 +75,7 @@ estimates house prices, and a page for engineers with live training and the code
 **Building with now**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,threejs,python,fastapi,pytorch,docker,postgres&perline=9" alt="TypeScript, React, Next.js, Three.js, Python, FastAPI, PyTorch, Docker, PostgreSQL">
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,threejs,python,fastapi,docker,postgres&perline=8" alt="TypeScript, React, Next.js, Three.js, Python, FastAPI, Docker, PostgreSQL">
 </p>
 
 ## 📫 Get in touch
