@@ -14,19 +14,20 @@ I'm a full-stack developer moving into **AI engineering**. I like building thing
 APIs, tested backends, accessible frontends — and now AI products that show their work instead of
 hiding it.
 
-- 🔭 **Building now:** [**Glassbox**](https://glassbox-ml.vercel.app) — an interactive walk-through of machine learning: train real models live, and follow each word through a tiny language model ([code](https://github.com/Mirshodhumber/glassbox))
+- 🔭 **Building now:** [**Glassbox**](https://glassbox-ml.vercel.app) — a tiny cousin of ChatGPT that you can see inside, explained in ten short steps for people who don't code ([code](https://github.com/Mirshodhumber/glassbox))
 - 🌱 **Learning:** TypeScript, React/Next.js, Python, FastAPI, PyTorch, the Claude API
 - 💼 **Looking for:** Full-Stack AI Engineer roles
 
 ## 🚀 Featured projects
 
 <a href="https://glassbox-ml.vercel.app">
-  <img src="https://raw.githubusercontent.com/Mirshodhumber/glassbox/main/docs/assets/token-engine.png" alt="Glassbox: one token travelling through every part of a small language model" width="100%">
+  <img src="assets/glassbox.jpg" alt="Glassbox, step 5 of 10: the machine looks back at each word of a sentence, then ranks its guesses for the next word, with hug first at 54%" width="100%">
 </a>
 <h3>🔍 <a href="https://github.com/Mirshodhumber/glassbox">Glassbox</a></h3>
 
-Watch machine learning happen, step by step: real models trained live, a digit reader in 3D, and a language
-model opened up so every calculation behind each word is on screen.
+Guess the missing word in a sentence. Then the cover comes off, and ten short steps show how a small language
+model makes the same guess, running in your own browser. There's also a machine that reads handwriting, one that
+estimates house prices, and a page for engineers with live training and the code.
 
 <a href="https://glassbox-ml.vercel.app"><b>▶ Live demo</b></a>
 
